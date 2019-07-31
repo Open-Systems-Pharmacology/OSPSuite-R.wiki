@@ -29,3 +29,35 @@ profvis({
 
 ### Graphics
 - [Export to SVG](https://stackoverflow.com/questions/12226822/how-to-save-a-plot-made-with-ggplot2-as-svg)
+
+### Setting up Linux environment for R development
+1. #### Install Ubuntu
+  * Download Ubuntu from https://ubuntu.com/download/desktop
+  * Tutorial: https://www.youtube.com/watch?v=oyNjjzg-UXo
+= >This is a very good intro to get ubuntu installed from scratch
+
+2. #### Setup R and R Studio
+  * Download R studio from [here](https://www.rstudio.com/products/rstudio/download/#download)
+At the time of writing: `rstudio-1.2.1335-amd64.deb`
+
+  * Then perform the followign commands
+```
+sudo apt-get install libopenblas-base r-base
+sudo apt-get install gdebi
+sudo gdebi rstudio-1.2.1335-amd64.deb
+sudo apt-get install libcurl4-openssl-dev
+sudo apt-get install libssl-dev
+sudo apt-get install libxml2-dev libxslt-dev
+```
+
+3. #### Install devtools
+
+  * Open R studio
+  * Enter command
+
+```R
+install.packages("devtools")
+```
+
+4. #### Install .NET Core
+[https://dotnet.microsoft.com/download/linux-package-manager/ubuntu18-04/sdk-current](https://dotnet.microsoft.com/download/linux-package-manager/ubuntu18-04/sdk-current)
