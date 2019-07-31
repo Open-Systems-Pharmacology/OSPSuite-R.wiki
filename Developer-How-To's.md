@@ -3,6 +3,11 @@
 ### Useful literature
 - [**Advanced R** by Hadley Wickham](https://adv-r.hadley.nz/)
 
+### Examples of "good" packages
+Examples of packages that can serve as inspiration:
+- [tidyverse](https://github.com/tidyverse)
+- [PKPDsim](https://github.com/InsightRX/PKPDsim)
+
 ### Useful shortcuts
 
 - Show all shortcuts: `Alt+Shift+K`
