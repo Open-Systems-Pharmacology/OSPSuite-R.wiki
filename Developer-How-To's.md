@@ -1,5 +1,8 @@
 ## Compilation of useful information for R-developers.
 
+### Coding standards
+https://github.com/Open-Systems-Pharmacology/Suite/blob/develop/CODING_STANDARDS_R.md
+
 ### Useful literature
 - [**Advanced R** by Hadley Wickham](https://adv-r.hadley.nz/)
 
