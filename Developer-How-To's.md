@@ -39,33 +39,45 @@ profvis({
 - [Export to SVG](https://stackoverflow.com/questions/12226822/how-to-save-a-plot-made-with-ggplot2-as-svg)
 
 ### Setting up Linux environment for R development
+As an example, a Hyper-V Virtual Machine under Windows 10 is used. Currently tested with Ubuntu 19.10
 1. #### Install Ubuntu
   * Download Ubuntu from https://ubuntu.com/download/desktop
   * Tutorial: https://www.youtube.com/watch?v=oyNjjzg-UXo
 = >This is a very good intro to get ubuntu installed from scratch
 
-2. #### Setup R and R Studio
+2. #### Install git
+- `sudo apt install git`
+
+3. #### Install nuget
+- `sudo apt install nuget`
+
+4. #### Install R
+- `sudo apt install r-base`
+
+5. #### Install R Studio
   * Download R studio from [here](https://www.rstudio.com/products/rstudio/download/#download)
-At the time of writing: `rstudio-1.2.1335-amd64.deb`
 
-  * Then perform the followign commands
-```
-sudo apt-get install libopenblas-base r-base
-sudo apt-get install gdebi
-sudo gdebi rstudio-1.2.1335-amd64.deb
-sudo apt-get install libcurl4-openssl-dev
-sudo apt-get install libssl-dev
-sudo apt-get install libxml2-dev libxslt-dev
-```
+6. #### Install devtools
+- `sudo apt update`
+- `sudo apt-get install libcurl4-openssl-dev`
+- `sudo apt-get install libssl-dev`
+- `sudo apt install libxml2-dev`
+- Install devtool from R Studio from CRAN
 
-3. #### Install devtools
+7. #### Install mono (as described here https://www.mono-project.com/download/stable/)
+- `sudo apt install gnupg ca-certificates`
+- `sudo apt autoremove`
+- `sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF`
+- Install the 5.18 version, as the latest stable is bugged atm: `echo "deb https://download.mono-project.com/repo/ubuntu stable-bionic/snapshots/5.18 main" | sudo tee /etc/apt/sources.list.d/mono-official-stable.list`
 
-  * Open R studio
-  * Enter command
+- _Alternative:_ install latest stable: `echo "deb https://download.mono-project.com/repo/ubuntu stable-bionic main" | sudo tee /etc/apt/sources.list.d/mono-official-stable.list`
+- `sudo apt update`
+- `sudo apt install mono-complete`
 
-```R
-install.packages("devtools")
-```
+8. #### Install some missing dependencies required to build rClr
+- `sudo apt-get install libglib2.0-dev`
 
-4. #### Install .NET Core
-[https://dotnet.microsoft.com/download/linux-package-manager/ubuntu18-04/sdk-current](https://dotnet.microsoft.com/download/linux-package-manager/ubuntu18-04/sdk-current)
+9. #### Install .NET SDK
+- See https://aka.ms/dotnet-download
+
+10. _Optionally:_ Install [MonoDevelop](https://www.monodevelop.com/)
