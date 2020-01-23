@@ -67,14 +67,13 @@ Within a R sesssion in a terminal
 
 ```
 install.package('devtools')
-devtools::install_github("onwhenrdy/rClr", ref="unix-fix")
+devtools::install_github("Open-Systems-Pharmacology/rClr")
 ```
 
 If you need to install package from folder do the following
 ```
-git clone https://github.com/onwhenrdy/rClr.git
+git clone https://github.com/Open-Systems-Pharmacology/rClr.git
 cd rClr
-git checkout unix-fix
 ```
 
 Within a R sesssion in a terminal
@@ -83,7 +82,7 @@ devtools::install_local("PATH TO INSTALL")
 ```
 
 Download ospsuite-r_9.0.18.zip package and unzip  it
-then from whitn a R session (replace with the path of the package)
+then from within an R session (replace with the path of the package)
 
 ```
 devtools::install_local("/home/michael/Desktop/ospsuite_9.0.18/ospsuite")
