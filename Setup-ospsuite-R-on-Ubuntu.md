@@ -82,8 +82,14 @@ devtools::install_local("PATH TO INSTALL")
 ```
 
 Download ospsuite-r_9.0.18.zip package and unzip  it
-then from within an R session (replace with the path of the package)
+then from within a R session (replace with the path of the package)
 
 ```
 devtools::install_local("/home/michael/Desktop/ospsuite_9.0.18/ospsuite")
+```
+
+Install ramaining dependencies for Reporting Engine
+```
+devtools::install_github("Open-Systems-Pharmacology/TLF-Library")
+devtools::install_github("Open-Systems-Pharmacology/OSPSuite.ReportingEngine")
 ```
