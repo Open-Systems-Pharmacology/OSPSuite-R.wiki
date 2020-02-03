@@ -93,3 +93,9 @@ Install ramaining dependencies for Reporting Engine
 devtools::install_github("Open-Systems-Pharmacology/TLF-Library")
 devtools::install_github("Open-Systems-Pharmacology/OSPSuite.ReportingEngine")
 ```
+
+# Start R Studio with the updated lib path
+
+```
+export LD_LIBRARY_PATH=~/OSPSuite-R/inst/lib/:LD_LIBRARY_PATH
+```
