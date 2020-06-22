@@ -41,8 +41,8 @@ make install
 ```
 
 # Install R packages
-1. Download **rClr_X.Y.Z_CentOS7.tar.gz** from https://github.com/Open-Systems-Pharmacology/rClr/releases/latest
-2. Download **ospsuite_x.y.z_centOS7.tar.gz** from https://github.com/Open-Systems-Pharmacology/OSPSuite-R/releases/latest
+1. Download **rClr_X.Y.Z_CentOS7.tar.gz** from<br> https://github.com/Open-Systems-Pharmacology/rClr/releases/latest
+2. Download **ospsuite_x.y.z_centOS7.tar.gz** from<br> https://github.com/Open-Systems-Pharmacology/OSPSuite-R/releases/latest
 3. Start R and install the packages (replace x.y.z with your package versions)
 ```
 install.packages("rClr_X.Y.Z_CentOS7.tar.gz")
