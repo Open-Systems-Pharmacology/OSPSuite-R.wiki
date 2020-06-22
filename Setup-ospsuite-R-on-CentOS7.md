@@ -50,5 +50,5 @@ install.packages("ospsuite_x.y.z_centOS7.tar.gz")
 ```
 
 # Adjust LD_LIBRARY_PATH
-Before ospsuite-R package can be used in R, LD_LIBRARY_PATH environment variable must be extended with `<R_Lib_Path>/ospsuite/lib`, e.g.: 
+Before ospsuite-R package can be used in R, LD_LIBRARY_PATH environment variable must be extended with `<R_Lib_Path>/ospsuite/lib`, e.g.: <br>
 `export LD_LIBRARY_PATH=/usr/local/lib64/R/library/ospsuite/lib:$LD_LIBRARY_PATH`
