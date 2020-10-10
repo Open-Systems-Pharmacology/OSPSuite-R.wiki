@@ -1,5 +1,9 @@
 ## Compilation of useful information for R-developers.
 
+### theme
+
+If you like vscode theme, use `https://github.com/anthonynorth/rscodeio`
+
 ### dev_mode
 
 `devtools::dev_mode` function switches your version of R into "development mode". This is useful to avoid clobbering the existing versions of CRAN packages that you need for other tasks. Calling dev_mode() again will turn development mode off, and return you to your default library setup.
