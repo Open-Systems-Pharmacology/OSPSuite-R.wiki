@@ -28,7 +28,6 @@ yum install R
 ```
 
 ## Alternative 2: install a specific R version 
-**Note: ospsuite-R currently runs only with R 3.5.x / 3.6.x**<br>
 Download R version of interest from https://cran.r-project.org/src/base/R-3/ (e.g. R-3.5.2.tar.gz), then execute
 ```
 tar xvzf R-3.5.2.tar.gz
