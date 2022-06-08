@@ -50,6 +50,10 @@ The pkgdown websites are hosted using [GitHub Pages](https://pages.github.com/).
 
 ![image](https://user-images.githubusercontent.com/11330453/172597006-57206e68-997b-451c-badb-a981fafb4d93.png)
 
+Make sure to also check the option to enforce the HTTPS protocol:
+
+![image](https://user-images.githubusercontent.com/11330453/172613717-a5647d03-d51a-4875-b4f0-3bc2a37ed606.png)
+
 Don't forget to update the repository "About" section with the package website URL:
 
 ![image](https://user-images.githubusercontent.com/11330453/172597588-738d7787-3538-4841-9f6b-e7f0dc3c127b.png)
