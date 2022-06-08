@@ -49,3 +49,7 @@ If you generate the website now, it will be written to `docs/dev/` folder and th
 The pkgdown websites are hosted using [GitHub Pages](https://pages.github.com/). Therefore, once you commit the `/docs` folder to the required branch, you will need to go to `Settings` page for package repo, and then go to `Pages`, and select the following option (assuming you have the permissions to do and the `/docs` folder located on the `develop` branch is the one that should be used to build the website):
 
 ![image](https://user-images.githubusercontent.com/11330453/172597006-57206e68-997b-451c-badb-a981fafb4d93.png)
+
+Don't forget to update the repository "About" section with the package website URL:
+
+![image](https://user-images.githubusercontent.com/11330453/172597588-738d7787-3538-4841-9f6b-e7f0dc3c127b.png)
