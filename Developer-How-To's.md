@@ -63,6 +63,10 @@ profvis({
 ### Graphics
 - [Export to SVG](https://stackoverflow.com/questions/12226822/how-to-save-a-plot-made-with-ggplot2-as-svg)
 
+### Snapshot testing
+- {ospsuite} uses snapshots to test the behavior of plot functions. Read [Introduction to snapshot testing in R](https://esqlabs.github.io/intro-to-snapshot-testing/#/title-slide) for information on how to.
+- If build fails because of failing snapshot tests, **never** accept new snapshots without manual review.
+
 ### Setting up Linux environment for R development
 As an example, a Hyper-V Virtual Machine under Windows 10 is used. Currently tested with Ubuntu 19.10
 1. #### Install Ubuntu
