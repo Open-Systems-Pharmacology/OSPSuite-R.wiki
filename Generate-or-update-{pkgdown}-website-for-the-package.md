@@ -25,6 +25,9 @@ pkgdown::build_reference()
 
 # to update vignettes
 pkgdown::build_articles()
+
+# to update one vignette
+pkgdown::build_article("data-combined-plotting") # specify name of the vignette without the .Rmd
 ```
 
 # Customize the website
