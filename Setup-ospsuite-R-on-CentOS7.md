@@ -2,7 +2,7 @@
 ```
 yum update
 yum install yum-utils
-yum install libxml2-devel git nuget
+yum install libxml2-devel git nuget librsvg2-tools
 ```
 
 # Install Mono 5.18 
